@@ -47,4 +47,10 @@ resource "aws_lambda_function" "this" {
     aws_iam_role_policy_attachment.logs,
     aws_cloudwatch_log_group.lambda,
   ]
+  lifecycle {
+    ignore_changes = [
+      filename,
+      source_code_hash,
+    ]
+  }
 }

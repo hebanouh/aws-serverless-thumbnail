@@ -1,0 +1,14 @@
+# Terraform state and cache (may contain sensitive data)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
+DAY1
+DAY2
+
+# Build artifacts
+layer/
+*.zip
+__pycache__/
